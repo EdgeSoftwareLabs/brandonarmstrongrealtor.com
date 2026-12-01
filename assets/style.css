@@ -1,4 +1,4 @@
-/* Palette taken from coloradospringshomesearches.com CSS */
+/* Palette taken from the existing team-site CSS */
 :root{--dark:#100D0C;--gold:#DAA52B;--gold-hi:#FFAB00;--blue:#2F72A9;--white:#FFFFFF;--off:#FCFCFC;--line:#CCCCCC;--black:#000000}
 *{box-sizing:border-box}
 body{margin:0;font:17px/1.7 "Urbanist",system-ui,sans-serif;color:var(--dark);background:var(--white)}
@@ -49,7 +49,7 @@ footer a{color:var(--white)}footer a:hover{color:var(--gold)}
 @media(max-width:860px){.menu{display:block;margin-left:auto;background:none;color:var(--white);border:1px solid var(--gold);padding:6px 14px;font:600 .8rem "Urbanist";text-transform:uppercase;letter-spacing:.12em}
 nav{width:100%;display:none}nav.open{display:block}nav ul{flex-direction:column;gap:0;padding-bottom:10px}nav a{display:block;padding:9px 0}
 .phone{margin-left:0;order:3;width:100%;padding-bottom:10px}.split{grid-template-columns:1fr;gap:32px}.hero{padding:80px 0 70px}section{padding:52px 0}.list{columns:1}.brand img{height:44px}}
-/* Home hero background video (from coloradospringshomesearches.com) */
+/* Home hero background video */
 .hero.has-video{position:relative;overflow:hidden;background:var(--dark) url(/assets/hero-poster.jpg) center/cover;min-height:min(78vh,640px);display:flex;align-items:center}
 .hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0}
 .hero-overlay{position:absolute;inset:0;background:linear-gradient(rgba(16,13,12,.55),rgba(16,13,12,.72));z-index:1}
